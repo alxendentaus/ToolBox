@@ -26,7 +26,7 @@ final class FileStore: ObservableObject {
         do {
             let contents = try FileManager.default.contentsOfDirectory(
                 at: currentDirectory,
-                includingPropertiesForKeys: [.isDirectoryKey, .fileSizeKey, .creationDateKey, .modificationDateKey],
+                includingPropertiesForKeys: [.isDirectoryKey, .fileSizeKey, .creationDateKey, .contentModificationDateKey],
                 options: [.skipsHiddenFiles]
             )
             for url in contents {
@@ -166,11 +166,11 @@ struct FileItem: Identifiable, Equatable {
     init(url: URL) {
         self.url = url
         self.name = url.lastPathComponent
-        let values = try? url.resourceValues(forKeys: [.isDirectoryKey, .fileSizeKey, .creationDateKey, .modificationDateKey])
+        let values = try? url.resourceValues(forKeys: [.isDirectoryKey, .fileSizeKey, .creationDateKey, .contentModificationDateKey])
         self.isDirectory = values?.isDirectory ?? false
         self.size = Int64(values?.fileSize ?? 0)
         self.createdAt = values?.creationDate
-        self.modifiedAt = values?.modificationDate
+        self.modifiedAt = values?.contentModificationDate
     }
 
     var iconName: String {
