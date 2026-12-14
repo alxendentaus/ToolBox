@@ -136,7 +136,7 @@ struct CountdownRow: View {
     private func timeBlock(value: Int, unit: String) -> some View {
         VStack(spacing: 0) {
             Text(String(format: "%02d", value))
-                .font(.system(.title3, design: .rounded, weight: .semibold))
+                .font(.system(.title3, weight: .semibold, design: .rounded))
                 .foregroundStyle(Color(hex: event.tint))
             Text(unit)
                 .font(.system(size: 9))
