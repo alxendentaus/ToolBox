@@ -87,18 +87,18 @@ struct CountdownWidgetEntryView: View {
             if parts.d > 0 {
                 HStack(alignment: .firstTextBaseline, spacing: 3) {
                     Text("\(parts.d)")
-                        .font(.system(size: bigFontSize, design: .rounded, weight: .bold))
+                        .font(.system(size: bigFontSize, weight: .bold, design: .rounded))
                         .foregroundStyle(Color(hex: event.tint))
                     Text("天")
                         .font(.caption)
                         .foregroundStyle(.secondary)
                     Text(String(format: "%02d:%02d", parts.h, parts.m))
-                        .font(.system(size: smallFontSize, design: .rounded, weight: .semibold))
+                        .font(.system(size: smallFontSize, weight: .semibold, design: .rounded))
                         .monospacedDigit()
                 }
             } else {
                 Text(String(format: "%02d:%02d:%02d", parts.h, parts.m, parts.s))
-                    .font(.system(size: bigFontSize - 6, design: .rounded, weight: .bold))
+                    .font(.system(size: bigFontSize - 6, weight: .bold, design: .rounded))
                     .monospacedDigit()
                     .foregroundStyle(Color(hex: event.tint))
                     .minimumScaleFactor(0.7)
