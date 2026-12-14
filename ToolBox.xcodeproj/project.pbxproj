@@ -1,0 +1,489 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A1000000000000000000001 /* ToolBoxApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001 /* ToolBoxApp.swift */; };
+		A1000000000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000002 /* ContentView.swift */; };
+		A1000000000000000000003 /* CountdownStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000003 /* CountdownStore.swift */; };
+		A1000000000000000000004 /* FileStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000004 /* FileStore.swift */; };
+		A1000000000000000000005 /* CountdownListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000005 /* CountdownListView.swift */; };
+		A1000000000000000000006 /* CountdownEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000006 /* CountdownEditView.swift */; };
+		A1000000000000000000007 /* FileManagerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000007 /* FileManagerView.swift */; };
+		A1000000000000000000008 /* CountdownEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000008 /* CountdownEvent.swift */; };
+		A1000000000000000000009 /* SharedStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000009 /* SharedStore.swift */; };
+		A100000000000000000000A /* Color+Hex.swift in Sources */ = {isa = PBXBuildFile; fileRef = A200000000000000000000A /* Color+Hex.swift */; };
+		A100000000000000000000B /* CountdownFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = A200000000000000000000B /* CountdownFormatter.swift */; };
+		A100000000000000000000C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A200000000000000000000C /* Assets.xcassets */; };
+		A100000000000000000000D /* ToolBoxWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = A200000000000000000000D /* ToolBoxWidget.swift */; };
+		A100000000000000000000E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A200000000000000000000E /* Assets.xcassets */; };
+		A100000000000000000000F /* CountdownEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000008 /* CountdownEvent.swift */; };
+		A1000000000000000000010 /* SharedStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000009 /* SharedStore.swift */; };
+		A1000000000000000000011 /* Color+Hex.swift in Sources */ = {isa = PBXBuildFile; fileRef = A200000000000000000000A /* Color+Hex.swift */; };
+		A1000000000000000000012 /* CountdownFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = A200000000000000000000B /* CountdownFormatter.swift */; };
+		A1000000000000000000013 /* ToolBoxWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = A2000000000000000000011 /* ToolBoxWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		A3000000000000000000001 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				A1000000000000000000013 /* ToolBoxWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		A2000000000000000000001 /* ToolBoxApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolBoxApp.swift; sourceTree = "<group>"; };
+		A2000000000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A2000000000000000000003 /* CountdownStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CountdownStore.swift; sourceTree = "<group>"; };
+		A2000000000000000000004 /* FileStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileStore.swift; sourceTree = "<group>"; };
+		A2000000000000000000005 /* CountdownListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CountdownListView.swift; sourceTree = "<group>"; };
+		A2000000000000000000006 /* CountdownEditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CountdownEditView.swift; sourceTree = "<group>"; };
+		A2000000000000000000007 /* FileManagerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileManagerView.swift; sourceTree = "<group>"; };
+		A2000000000000000000008 /* CountdownEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CountdownEvent.swift; sourceTree = "<group>"; };
+		A2000000000000000000009 /* SharedStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedStore.swift; sourceTree = "<group>"; };
+		A200000000000000000000A /* Color+Hex.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Hex.swift"; sourceTree = "<group>"; };
+		A200000000000000000000B /* CountdownFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CountdownFormatter.swift; sourceTree = "<group>"; };
+		A200000000000000000000C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A200000000000000000000D /* ToolBoxWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolBoxWidget.swift; sourceTree = "<group>"; };
+		A200000000000000000000E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A200000000000000000000F /* ToolBox.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ToolBox.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A2000000000000000000010 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A2000000000000000000011 /* ToolBoxWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ToolBoxWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		A2000000000000000000012 /* ToolBox.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ToolBox.entitlements; sourceTree = "<group>"; };
+		A2000000000000000000013 /* ToolBoxWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ToolBoxWidget.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A4000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A4000000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A5000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A5000000000000000000003 /* ToolBox */,
+				A5000000000000000000004 /* ToolBoxWidget */,
+				A5000000000000000000005 /* Shared */,
+				A5000000000000000000002 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A5000000000000000000002 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A200000000000000000000F /* ToolBox.app */,
+				A2000000000000000000011 /* ToolBoxWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A5000000000000000000003 /* ToolBox */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000001 /* ToolBoxApp.swift */,
+				A2000000000000000000002 /* ContentView.swift */,
+				A5000000000000000000006 /* Models */,
+				A5000000000000000000007 /* Views */,
+				A200000000000000000000C /* Assets.xcassets */,
+				A2000000000000000000010 /* Info.plist */,
+				A2000000000000000000012 /* ToolBox.entitlements */,
+			);
+			path = ToolBox;
+			sourceTree = "<group>";
+		};
+		A5000000000000000000004 /* ToolBoxWidget */ = {
+			isa = PBXGroup;
+			children = (
+				A200000000000000000000D /* ToolBoxWidget.swift */,
+				A200000000000000000000E /* Assets.xcassets */,
+				A2000000000000000000013 /* ToolBoxWidget.entitlements */,
+			);
+			path = ToolBoxWidget;
+			sourceTree = "<group>";
+		};
+		A5000000000000000000005 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000008 /* CountdownEvent.swift */,
+				A2000000000000000000009 /* SharedStore.swift */,
+				A200000000000000000000A /* Color+Hex.swift */,
+				A200000000000000000000B /* CountdownFormatter.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		A5000000000000000000006 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000003 /* CountdownStore.swift */,
+				A2000000000000000000004 /* FileStore.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A5000000000000000000007 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000005 /* CountdownListView.swift */,
+				A2000000000000000000006 /* CountdownEditView.swift */,
+				A2000000000000000000007 /* FileManagerView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A6000000000000000000001 /* ToolBox */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A7000000000000000000003 /* Build configuration list for PBXNativeTarget "ToolBox" */;
+			buildPhases = (
+				A8000000000000000000001 /* Sources */,
+				A4000000000000000000001 /* Frameworks */,
+				A8000000000000000000002 /* Resources */,
+				A3000000000000000000001 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A6000000000000000000003 /* PBXTargetDependency */,
+			);
+			name = ToolBox;
+			productName = ToolBox;
+			productReference = A200000000000000000000F /* ToolBox.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A6000000000000000000002 /* ToolBoxWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A7000000000000000000004 /* Build configuration list for PBXNativeTarget "ToolBoxWidget" */;
+			buildPhases = (
+				A8000000000000000000003 /* Sources */,
+				A4000000000000000000002 /* Frameworks */,
+				A8000000000000000000004 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ToolBoxWidget;
+			productName = ToolBoxWidget;
+			productReference = A2000000000000000000011 /* ToolBoxWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A6000000000000000000000 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					A6000000000000000000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					A6000000000000000000002 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = A7000000000000000000001 /* Build configuration list for PBXProject "ToolBox" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = A5000000000000000000001;
+			productRefGroup = A5000000000000000000002 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A6000000000000000000001 /* ToolBox */,
+				A6000000000000000000002 /* ToolBoxWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A8000000000000000000002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A100000000000000000000C /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A8000000000000000000004 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A100000000000000000000E /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A8000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000000000000000000001 /* ToolBoxApp.swift in Sources */,
+				A1000000000000000000002 /* ContentView.swift in Sources */,
+				A1000000000000000000003 /* CountdownStore.swift in Sources */,
+				A1000000000000000000004 /* FileStore.swift in Sources */,
+				A1000000000000000000005 /* CountdownListView.swift in Sources */,
+				A1000000000000000000006 /* CountdownEditView.swift in Sources */,
+				A1000000000000000000007 /* FileManagerView.swift in Sources */,
+				A1000000000000000000008 /* CountdownEvent.swift in Sources */,
+				A1000000000000000000009 /* SharedStore.swift in Sources */,
+				A100000000000000000000A /* Color+Hex.swift in Sources */,
+				A100000000000000000000B /* CountdownFormatter.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A8000000000000000000003 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A100000000000000000000D /* ToolBoxWidget.swift in Sources */,
+				A100000000000000000000F /* CountdownEvent.swift in Sources */,
+				A1000000000000000000010 /* SharedStore.swift in Sources */,
+				A1000000000000000000011 /* Color+Hex.swift in Sources */,
+				A1000000000000000000012 /* CountdownFormatter.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A6000000000000000000003 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A6000000000000000000002 /* ToolBoxWidget */;
+			targetProxy = A9000000000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXContainerItemProxy section */
+		A9000000000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A6000000000000000000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A6000000000000000000002;
+			remoteInfo = ToolBoxWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin XCBuildConfiguration section */
+		AA000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AA000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AA000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ToolBox/ToolBox.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ToolBox/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.toolbox;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AA000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ToolBox/ToolBox.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ToolBox/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.toolbox;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		AA000000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ToolBoxWidget/ToolBoxWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = ToolBoxWidget;
+				INFOPLIST_KEY_NSExtensionPointIdentifier = com.apple.widgetkit-extension;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.toolbox.ToolBoxWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AA000000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ToolBoxWidget/ToolBoxWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = ToolBoxWidget;
+				INFOPLIST_KEY_NSExtensionPointIdentifier = com.apple.widgetkit-extension;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.toolbox.ToolBoxWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A7000000000000000000001 /* Build configuration list for PBXProject "ToolBox" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA000000000000000000001 /* Debug */,
+				AA000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A7000000000000000000003 /* Build configuration list for PBXNativeTarget "ToolBox" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA000000000000000000003 /* Debug */,
+				AA000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A7000000000000000000004 /* Build configuration list for PBXNativeTarget "ToolBoxWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA000000000000000000005 /* Debug */,
+				AA000000000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A6000000000000000000000 /* Project object */;
+}

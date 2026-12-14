@@ -1,0 +1,51 @@
+# Codemagic 云端构建配置 —— 产出未签名 IPA(供 SideStore 侧载)
+# 文档: https://docs.codemagic.io/yaml-configuration/yaml-configuration/
+workflows:
+  ios-unsigned-ipa:
+    name: ToolBox iOS (unsigned IPA for sideload)
+    max_build_duration: 60
+    instance_type: mac_mini_m2
+    environment:
+      xcode: latest
+
+    scripts:
+      - name: 列出 scheme(诊断用)
+        script: xcodebuild -list -project ToolBox.xcodeproj
+
+      - name: 构建归档(关闭签名)
+        script: |
+          xcodebuild \
+            -project ToolBox.xcodeproj \
+            -scheme ToolBox \
+            -configuration Release \
+            -destination generic/platform=iOS \
+            -archivePath $CM_BUILD_DIR/build/ToolBox.xcarchive \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            clean archive
+
+      # 直接把未签名的 .app 打包成标准 IPA 结构(Payload/*.app + zip),
+      # 完全绕开 exportArchive 的签名校验。SideStore 侧载时会被重新签名。
+      - name: 手动打包未签名 IPA
+        script: |
+          cd $CM_BUILD_DIR/build
+          rm -rf ipa_payload Payload
+          mkdir -p ipa_payload/Payload
+          cp -R ToolBox.xcarchive/Products/Applications/ToolBox.app ipa_payload/Payload/
+          cd ipa_payload
+          zip -qry ../ToolBox-unsigned.ipa Payload
+          cd ..
+          echo "IPA 已生成:"
+          ls -lh ToolBox-unsigned.ipa
+
+    artifacts:
+      - build/ToolBox-unsigned.ipa
+
+    publishing:
+      email:
+        recipients:
+          - your-email@example.com   # 改成你的邮箱以接收构建通知
+        notify:
+          success: true
+          failure: true
